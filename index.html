@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roba Graphics — Graphic Design &amp; Brand Identity Portfolio</title>
+
+  <!-- Primary Meta Tags -->
+  <meta name="title" content="Roba Graphics — Graphic Design &amp; Brand Identity Portfolio" />
+  <meta name="description" content="Explore the graphic design portfolio of Roba Graphics in Addis Ababa, Ethiopia. Bold logo designs, brand identities, mockups, and event posters." />
+  <meta name="keywords" content="Roba Graphics, Graphic Design, Logo Design, Poster Design, Brand Identity, Addis Ababa, Ethiopia, Roba Girmaye" />
+  <meta name="author" content="Roba Girmaye" />
+  <meta name="theme-color" content="#00156a" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Facebook / Telegram / WhatsApp -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Roba Graphics — Graphic Design &amp; Brand Identity" />
+  <meta property="og:description" content="Bold logo marks, cohesive brand identities, and high-impact posters crafted in Addis Ababa, Ethiopia." />
+  <meta property="og:image" content="src/logo.png" />
+  <meta property="og:site_name" content="Roba Graphics" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Roba Graphics — Graphic Design &amp; Brand Identity" />
+  <meta name="twitter:description" content="Bold logo marks, cohesive brand identities, and high-impact posters crafted in Addis Ababa, Ethiopia." />
+  <meta name="twitter:image" content="src/logo.png" />
+
+  <link rel="icon" type="image/png" href="src/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand">
+        <img src="src/logo.png" alt="Roba Graphics Logo" class="nav-logo" />
+        <span>Roba Graphics</span>
+      </a>
+
+      <div class="nav-actions">
+        <nav class="nav-links" id="navLinks">
+          <a href="#home" class="nav-link active">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#portfolio" class="nav-link">Portfolio</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark/light mode">
+          <span class="theme-icon" id="themeIcon" aria-hidden="true">&#9790;</span>
+        </button>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Home Section -->
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <p class="hero-tag">Graphic Design &amp; Brand Identity</p>
+          <h1>Roba Graphics</h1>
+          <p class="hero-subtitle">
+            Crafting bold logos, brand identities, and high-impact posters for businesses and communities in Addis Ababa and beyond.
+          </p>
+          <div class="hero-actions">
+            <a href="#portfolio" class="btn btn-primary">View Portfolio</a>
+            <a href="#contact" class="btn btn-outline">Get in Touch</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="logo-card">
+            <img src="src/logo.png" alt="Roba Graphics" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+      <div class="container about-grid">
+        <div class="about-image-wrap">
+          <img src="src/profile.png" alt="Roba Girmaye" class="about-image" />
+        </div>
+        <div class="about-content">
+          <span class="section-label">About</span>
+          <h2>Designing visuals that speak clearly.</h2>
+          <p>
+            I'm <strong>Roba Girmaye</strong>, a graphic designer based in Addis Ababa, Ethiopia. I specialize in creating clean, memorable logo marks, cohesive brand identities, and eye-catching promotional posters.
+          </p>
+          <p>
+            Every design is built around clarity, contrast, and purpose—helping brands, startups, and events stand out both digitally and in print.
+          </p>
+          <div class="about-stats">
+            <div class="stat-box">
+              <span class="stat-num">16</span>
+              <span class="stat-label">Logos &amp; Variants</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num">13</span>
+              <span class="stat-label">Posters &amp; Mockups</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num">Addis Ababa</span>
+              <span class="stat-label">Based In</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section (Images Only, No Descriptions) -->
+    <section id="portfolio" class="section portfolio">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Portfolio</span>
+          <h2>Selected Works</h2>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="filter-bar" role="tablist" aria-label="Portfolio categories">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-filter="logos" role="tab" aria-selected="false">Logos</button>
+          <button class="filter-btn" data-filter="posters" role="tab" aria-selected="false">Posters</button>
+        </div>
+
+        <!-- Image Grid (No Descriptions) -->
+        <div class="portfolio-grid" id="portfolioGrid">
+          <!-- LOGOS -->
+          <div class="portfolio-item" data-category="logos"><img src="src/gem1.png" alt="Logo" loading="lazy" /></div>
+          <div class="portfolio-item" data-category="logos"><img src="src/golden-institute.png" alt="Logo" loading="lazy" /></div>
+          <div class="portfolio-item" data-category="logos"><img src="src/yd-dark.png" alt="Logo" loading="lazy" /></div>
+          <div class="portfolio-item" data-category="logos"><img src="src/yd-light.png" alt="Logo" loading="lazy" /></div>
+          <div class="portfolio-item" data-category="logos"><img src="src/blueprint-creative.png" alt="Logo" loading="lazy" /></div>
+          <div class="portfolio-item" data-category="logos"><img src="src/akiya-horizontal.png" alt="Logo" loading="lazy" /></div>
+          <div class="portfolio-item" data-category="logos"><img src="src/akiya-vertical.png" alt="Logo" loading="lazy" /></div>
+          <div class="portfolio-item" data-category="logos"><img src="src/connect-collab.png" alt="Logo" loading="lazy" /></div>
+          <div class="portfolio-item" data-category="logos"><img src="src/gememarket-walk.png" alt="Logo" loading="lazy" /></div>
+          <div class="portfolio-item" data-category="logos"><img src="src/gememarket-stacked.png" alt="Logo" loading="lazy" /></div>
+          <div class="portfolio-item" data-category="logos"><img src="src/awnta.png" alt="Logo" loading="lazy" /></div>
+          <div class="portfolio-item" data-category="logos"><img src="src/addora.png" alt="Logo" loading="lazy" /></div>
+          <div class="portfolio-item" data-category="logos"><img src="src/yakob-furniture.png" alt="Logo" loading="lazy" /></div>
+          <div class="portfolio-item" data-category="logos"><img src="src/kicks-shega.png" alt="Logo" loading="lazy" /></div>
+          <div class="portfolio-item" data-category="logos"><img src="src/withunion.png" alt="Logo" loading="lazy" /></div>
+          <div class="portfolio-item" data-category="logos"><img src="src/dr-alemu.png" alt="Logo" loading="lazy" /></div>
+
+          <!-- POSTERS & MOCKUPS -->
+          <div class="portfolio-item" data-category="posters"><img src="src/connect3.png" alt="Poster" loading="lazy" /></div>
+          <div class="portfolio-item" data-category="posters"><img src="src/connect4.png" alt="Poster" loading="lazy" /></div>
+          <div class="portfolio-item" data-category="posters"><img src="src/eternalLife.png" alt="Poster" loading="lazy" /></div>
+          <div class="portfolio-item" data-category="posters"><img src="src/insta1.png" alt="Poster" loading="lazy" /></div>
+          <div class="portfolio-item" data-category="posters"><img src="src/insta2.png" alt="Poster" loading="lazy" /></div>
+          <div class="portfolio-item" data-category="posters"><img src="src/insta3.png" alt="Poster" loading="lazy" /></div>
+          <div class="portfolio-item" data-category="posters"><img src="src/mornigPrayer2.png" alt="Poster" loading="lazy" /></div>
+          <div class="portfolio-item" data-category="posters"><img src="src/preaching.png" alt="Poster" loading="lazy" /></div>
+          <div class="portfolio-item" data-category="posters"><img src="src/salemNight.png" alt="Poster" loading="lazy" /></div>
+          <div class="portfolio-item" data-category="posters"><img src="src/shega1mock.png" alt="Poster" loading="lazy" /></div>
+          <div class="portfolio-item" data-category="posters"><img src="src/shega2mock.png" alt="Poster" loading="lazy" /></div>
+          <div class="portfolio-item" data-category="posters"><img src="src/TrueWorship_2.png" alt="Poster" loading="lazy" /></div>
+          <div class="portfolio-item" data-category="posters"><img src="src/salemNight2.png" alt="Poster" loading="lazy" /></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Contact</span>
+          <h2>Let's Work Together</h2>
+          <p class="section-desc">Reach out directly for logo design, branding, or poster projects.</p>
+        </div>
+
+        <div class="contact-grid">
+          <a href="tel:+2519667104" class="contact-card">
+            <span class="contact-label">Call</span>
+            <span class="contact-value">+251 966 7104</span>
+          </a>
+
+          <a href="https://t.me/Robaz4" target="_blank" rel="noopener noreferrer" class="contact-card">
+            <span class="contact-label">Telegram</span>
+            <span class="contact-value">@Robaz4</span>
+          </a>
+
+          <a href="https://wa.me/2519667104" target="_blank" rel="noopener noreferrer" class="contact-card">
+            <span class="contact-label">WhatsApp</span>
+            <span class="contact-value">+251 966 7104</span>
+          </a>
+
+          <div class="contact-card static-card">
+            <span class="contact-label">Address</span>
+            <span class="contact-value">Addis Ababa, Ethiopia</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="year"></span> Roba Graphics. All rights reserved.</p>
+      <a href="#home" class="back-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Portfolio Images -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close preview">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">&#10094;</button>
+    <img src="" alt="Portfolio preview" class="lightbox-img" id="lightboxImg" />
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">&#10095;</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
