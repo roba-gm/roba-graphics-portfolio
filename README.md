@@ -16,8 +16,8 @@ roba-graphics/
 ├── src/
 │   ├── logo.png
 │   ├── profile.png
-│   ├── (16 logo images)
-│   └── (13 poster & mockup images)
+│   ├── logo images
+│   └── poster & mockup images
 ├── index.html
 ├── styles.css
 ├── script.js
