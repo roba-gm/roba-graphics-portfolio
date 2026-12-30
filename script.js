@@ -63,24 +63,74 @@ document.addEventListener("DOMContentLoaded", () => {
   // Portfolio category filter
   const filterButtons = document.querySelectorAll(".filter-btn");
   const portfolioItems = Array.from(document.querySelectorAll(".portfolio-item"));
+  const portfolioCategories = ["logos", "posters"];
+  const initialVisibleCount = 10;
+  const pageSize = 8;
+  const visibleCounts = { logos: initialVisibleCount, posters: initialVisibleCount };
+  const categorySections = Object.fromEntries(
+    portfolioCategories.map((category) => [
+      category,
+      document.getElementById(category)
+    ])
+  );
+  const categoryItems = Object.fromEntries(
+    portfolioCategories.map((category) => [
+      category,
+      portfolioItems.filter((item) => item.dataset.category === category)
+    ])
+  );
+
+  const updateCategory = (category) => {
+    const items = categoryItems[category];
+    items.forEach((item, index) => {
+      item.classList.toggle("hidden", index >= visibleCounts[category]);
+    });
+
+    document.querySelectorAll(`.portfolio-page-btn[data-category="${category}"]`).forEach((button) => {
+      const shouldHide = button.dataset.action === "less"
+        ? visibleCounts[category] <= initialVisibleCount
+        : visibleCounts[category] >= items.length;
+      button.hidden = shouldHide;
+    });
+  };
+
+  const setPortfolioFilter = (filter) => {
+    filterButtons.forEach((button) => {
+      const isActive = button.dataset.filter === filter;
+      button.classList.toggle("active", isActive);
+      button.setAttribute("aria-selected", String(isActive));
+    });
+
+    portfolioCategories.forEach((category) => {
+      categorySections[category].classList.toggle("hidden", filter !== "all" && filter !== category);
+    });
+  };
 
   filterButtons.forEach((btn) => {
     btn.addEventListener("click", () => {
-      const filter = btn.dataset.filter;
-
-      filterButtons.forEach((b) => {
-        b.classList.remove("active");
-        b.setAttribute("aria-selected", "false");
-      });
-      btn.classList.add("active");
-      btn.setAttribute("aria-selected", "true");
-
-      portfolioItems.forEach((item) => {
-        const match = filter === "all" || item.dataset.category === filter;
-        item.classList.toggle("hidden", !match);
-      });
+      setPortfolioFilter(btn.dataset.filter);
     });
   });
+
+  links.forEach((link) => {
+    if (link.dataset.filter) {
+      link.addEventListener("click", () => setPortfolioFilter(link.dataset.filter));
+    }
+  });
+
+  document.querySelectorAll(".portfolio-page-btn").forEach((button) => {
+    button.addEventListener("click", () => {
+      const category = button.dataset.category;
+      const direction = button.dataset.action === "more" ? 1 : -1;
+      visibleCounts[category] = Math.max(
+        initialVisibleCount,
+        Math.min(categoryItems[category].length, visibleCounts[category] + direction * pageSize)
+      );
+      updateCategory(category);
+    });
+  });
+
+  portfolioCategories.forEach(updateCategory);
 
   // Lightbox viewer
   const lightbox = document.getElementById("lightbox");
@@ -93,7 +143,9 @@ document.addEventListener("DOMContentLoaded", () => {
   let currentIndex = 0;
 
   const openLightbox = (item) => {
-    visibleItems = portfolioItems.filter((el) => !el.classList.contains("hidden"));
+    visibleItems = portfolioItems.filter((el) =>
+      !el.classList.contains("hidden") && !el.closest(".portfolio-category").classList.contains("hidden")
+    );
     currentIndex = visibleItems.indexOf(item);
     const img = item.querySelector("img");
     lightboxImg.src = img.src;
