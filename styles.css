@@ -600,6 +600,14 @@ a {
     grid-template-columns: 1fr;
   }
 
+  .nav-actions {
+    gap: 14px;
+  }
+
+  .nav-links {
+    gap: 16px;
+  }
+
   .about-image-wrap {
     max-width: 340px;
     margin: 0 auto;
